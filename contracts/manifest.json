@@ -1,0 +1,600 @@
+{
+  "contract": "sparknet-contract-manifest",
+  "contracts": [
+    {
+      "contract": "abac",
+      "file": "abac-schema.json",
+      "schema_version": "1.0",
+      "sha256": "f9ca216f22df02b538b5e3f37f77957a63b6d7f7434e77beccaa5b3ec4431a71"
+    },
+    {
+      "contract": "agent-schema",
+      "file": "agent-schema.json",
+      "schema_version": "1.0",
+      "sha256": "46bca7bb340167cf236dd4ebd85525e6fa31b199cd9af0c9a126d0a0f9b25ad9"
+    },
+    {
+      "contract": "capabilities",
+      "file": "capabilities.json",
+      "schema_version": "1.1",
+      "sha256": "ff482911150f9c08f90aab833c647ee88528a734db639d92ee2a5d5343b7f148"
+    },
+    {
+      "contract": "collab-schema",
+      "file": "collab-schema.json",
+      "schema_version": "1.0",
+      "sha256": "bf52ac17f1ec683a1b5325b660bec842c6248eeb135ed8cc42b28967dd0814e6"
+    },
+    {
+      "contract": "container-registry-schema",
+      "file": "container-registry-schema.json",
+      "schema_version": "1.0",
+      "sha256": "dd7ce446f472711542c6f93472e8b4a8719c2c629db155b55f7ab7b3da69a264"
+    },
+    {
+      "contract": "data-lake-schema",
+      "file": "data-lake-schema.json",
+      "schema_version": "1.0",
+      "sha256": "04f8c92051f56164989e3c16bece56122d039fc55243da23a7e36fc6e481ec96"
+    },
+    {
+      "contract": "distillation-schema",
+      "file": "distillation-schema.json",
+      "schema_version": 1,
+      "sha256": "03e66d35c84258e9aafe4381634af621bbc79b4e3f3ad2b66a288e8992b37350"
+    },
+    {
+      "contract": "eval-report",
+      "file": "eval-report-schema.json",
+      "schema_version": "1.0",
+      "sha256": "91815021edfdeb536dc6629c12006b892a9b0311055e77cad5f1dbbb86d3b50d"
+    },
+    {
+      "contract": "event-schema",
+      "file": "event-schema.json",
+      "schema_version": "1.0",
+      "sha256": "695a33c8f67fddd6ea8efb220c61e093e64d19481540cd6625b73c495bd00c84"
+    },
+    {
+      "contract": "exec-schema",
+      "file": "exec-schema.json",
+      "schema_version": "1.0",
+      "sha256": "4a0b3ab3123691bac13e13f403624417b051e30c805e88b330a357f6cfddddc0"
+    },
+    {
+      "contract": "graph-schema",
+      "file": "graph-schema.json",
+      "schema_version": "1.0",
+      "sha256": "b0155b8a1671774a2dacc693233818cd45de9fbbe206995c02b094765b906b57"
+    },
+    {
+      "contract": "guard-approval",
+      "file": "guard-approval.json",
+      "schema_version": "1.0",
+      "sha256": "e95dad8bfda51ef83020ac9ee9c39e89bb345268517ac7ff73c68ee71ea45f7c"
+    },
+    {
+      "contract": "hybrid-schema",
+      "file": "hybrid-schema.json",
+      "schema_version": "1.0",
+      "sha256": "c05cb6cffb5b182eb6c77d97846aeff538433bced175252099c2ef3efda5907b"
+    },
+    {
+      "contract": "identity-schema",
+      "file": "identity-schema.json",
+      "schema_version": "1.0",
+      "sha256": "a009f08b1f3137a2ff94d1ecd6d270cdf33116d5b8dcf9d3a36b6fc5eeacf260"
+    },
+    {
+      "contract": "inventory-schema",
+      "file": "inventory-schema.json",
+      "schema_version": 1,
+      "sha256": "992e96bac463ccedc0363e593fb43a4a41cbaf368826b558734dd5c0888b3c72"
+    },
+    {
+      "contract": "issue-schema",
+      "file": "issue-schema.json",
+      "schema_version": 1,
+      "sha256": "77dfcd6cd965351a798a9d35c1bbd9475864a2c3027d23c8bf068ea164550a02"
+    },
+    {
+      "contract": "memory-schema",
+      "file": "memory-schema.json",
+      "schema_version": 1,
+      "sha256": "a7bc9efdb40cb8980697ede47a2e98722b58cccf011dcca13ebdf6df3ca1cc90"
+    },
+    {
+      "contract": "model-catalog",
+      "file": "model-catalog.json",
+      "schema_version": "1.0",
+      "sha256": "32bb82eaef89dd3aaa0d2ad8dadaab22998c4bcdd1ed7915ad0a6c1724c9d85a"
+    },
+    {
+      "contract": "model-route-schema",
+      "file": "model-route-schema.json",
+      "schema_version": "1.0",
+      "sha256": "24c1b694ca2ff480d71f94c1d5c138e7c4660a170a8e808cdac4561dbba78ec5"
+    },
+    {
+      "contract": "nocturnal-artifact-schema",
+      "file": "nocturnal-artifact-schema.json",
+      "schema_version": "1.0",
+      "sha256": "b1c2576319d76973641e1565ff3d6fc0e6d22395601d9cda1b8772d302068f8a"
+    },
+    {
+      "contract": "overlay",
+      "file": "overlay.json",
+      "schema_version": "1.0",
+      "sha256": "3b73cb625f33aabb19345a94491702def0731a2b85496115e3406cad5ec83437"
+    },
+    {
+      "contract": "package-schema",
+      "file": "package-schema.json",
+      "schema_version": "1.0",
+      "sha256": "cccce27751e594dffa07a27922ad8ef4b122ce47c60ea8b35347da8897268ae7"
+    },
+    {
+      "contract": "pipeline-schema",
+      "file": "pipeline-schema.json",
+      "schema_version": "1.0",
+      "sha256": "4b19ed10e49d318abe652fb849c5b8aba45e38977b279a35af0120cfea38852a"
+    },
+    {
+      "contract": "ports",
+      "file": "ports.json",
+      "schema_version": "2.1",
+      "sha256": "94878421d2db99354f5b68e9431c43dc0a286e4fba73f858d633298afddf74a6"
+    },
+    {
+      "contract": "proposal-schema",
+      "file": "proposal-schema.json",
+      "schema_version": 1,
+      "sha256": "223cd6772328658665ab10c6c4448859c02ae8cf4bcecdc30e8e1aa40cf40782"
+    },
+    {
+      "contract": "reflex",
+      "file": "reflex-schema.json",
+      "schema_version": "1.0",
+      "sha256": "4e2b86e0fc42e8067ddd026afa5889e226fe9cb0b11c2681cd3529908440a7e2"
+    },
+    {
+      "contract": "registry-publication",
+      "file": "registry-publication.json",
+      "schema_version": "1.0",
+      "sha256": "9a2ff3a020eef1636084b0942bb718aa794aad6e8ca32604b4251791af60e92a"
+    },
+    {
+      "contract": "registry-schema",
+      "file": "registry-schema.json",
+      "schema_version": "1.0",
+      "sha256": "70a8b15bd1919d92eb4eebd39b05a032682f9dc77cdcdeb4639a60ed06fffd5a"
+    },
+    {
+      "contract": "release-schema",
+      "file": "release-schema.json",
+      "schema_version": "1.0",
+      "sha256": "5fd048cd6167ef3cca098de901efdda975b25765a68a17a1cfb5e1646a9f28f8"
+    },
+    {
+      "contract": "resource-directory-schema",
+      "file": "resource-directory-schema.json",
+      "schema_version": "1.0",
+      "sha256": "d4983fa58d39746f6f2680e01407fe381a6e8a380d061f90193b856b230bf6c9"
+    },
+    {
+      "contract": "rfi-schema",
+      "file": "rfi-schema.json",
+      "schema_version": "1.0",
+      "sha256": "377f608c1bfc001d2c4226ea4640a46aac7820d8131fdac8d4d9cdaeb57191c3"
+    },
+    {
+      "contract": "sandbox-schema",
+      "file": "sandbox-schema.json",
+      "schema_version": "1.0",
+      "sha256": "83c802b637ea634f87614688a18ed3f87f6cf3154ed83291fab33401042defcf"
+    },
+    {
+      "contract": "self-improvement-schema",
+      "file": "self-improvement-schema.json",
+      "schema_version": "1.0",
+      "sha256": "8be1e8f681630a7e1757d3db372f8e64a93abb8b6e75a71890f4cbb0c3fb6d2e"
+    },
+    {
+      "contract": "skill-catalog",
+      "file": "skill-catalog-schema.json",
+      "schema_version": "1.0",
+      "sha256": "2ec485ba529c627263c526e9254a35bfb1a678a51fdf6ce3f35badfc33461d11"
+    },
+    {
+      "contract": "skill-eval",
+      "file": "skill-eval-schema.json",
+      "schema_version": "1.0",
+      "sha256": "6154545e6bcd905cb506b26129df221171876a2684b9431f5561279267acd346"
+    },
+    {
+      "contract": "skill-policy",
+      "file": "skill-policy.json",
+      "schema_version": "1.0",
+      "sha256": "d45c4ec04d350ab06af6c4e68d46d14cb3732da786353bd85bff16ac4e426c8c"
+    },
+    {
+      "contract": "step89-admin-schema",
+      "file": "step89-admin-schema.json",
+      "schema_version": "1.0",
+      "sha256": "41d286ae7ac317192fb03537beccd4455ea8edc39e64a5266dbf7dda94268c2c"
+    },
+    {
+      "contract": "step89-matrix",
+      "file": "step89-matrix.json",
+      "schema_version": "1.0",
+      "sha256": "5da3ca3ea89e2bcca64b9b12280a18b16204196bddfe64d553f454992d01f785"
+    },
+    {
+      "contract": "telemetry-schema",
+      "file": "telemetry-schema.json",
+      "schema_version": "1.0",
+      "sha256": "29ea64c67e8877baadedcf6eaea5bad2af8ca704d5b05edd8a6303673dde83d6"
+    },
+    {
+      "contract": "tracking-schema",
+      "file": "tracking-schema.json",
+      "schema_version": 1,
+      "sha256": "9bb8d0a602c91b7053db27eab21256f745b5c57749906b84a4903d1fcfdcd8b4"
+    },
+    {
+      "contract": "understand-schema",
+      "file": "understand-schema.json",
+      "schema_version": 1,
+      "sha256": "ef45970e281a3def4d203e50ec8c0e063c51ad809e137f2e4d8637b133b1a9c5"
+    },
+    {
+      "contract": "uplift-schema",
+      "file": "uplift-schema.json",
+      "schema_version": 1,
+      "sha256": "a116b67fded476e3732b854c75b6a3c92fe934bc0c1457bbf4aad92c6bf6be04"
+    }
+  ],
+  "do_not_edit": true,
+  "generated_by": "scripts/sparknet-render.py",
+  "known_capabilities": [
+    "admin-supervise",
+    "cluster-dispatch",
+    "cluster-serve",
+    "cluster-vote",
+    "cross-department-share",
+    "guard-apply",
+    "issue-report",
+    "memory-federate",
+    "memory-supervise",
+    "model-route",
+    "model-uplift",
+    "p2p-sync",
+    "push-receive",
+    "sandbox-supervise",
+    "telemetry"
+  ],
+  "node_ports": {
+    "3000": {
+      "bound_by": "node",
+      "host_published": true,
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "node-webui"
+    },
+    "4110": {
+      "bound_by": "node",
+      "host_published": true,
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "sparknet-memory"
+    },
+    "4200": {
+      "bound_by": "node",
+      "host_published": true,
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "node-opencode"
+    },
+    "4204": {
+      "bound_by": "node",
+      "host_published": false,
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "node-opencode-engine"
+    },
+    "4222": {
+      "bound_by": "node",
+      "host_published": true,
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "node-nats"
+    },
+    "6333": {
+      "bound_by": "node",
+      "host_published": true,
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "qdrant"
+    },
+    "6334": {
+      "bound_by": "node",
+      "host_published": true,
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "qdrant"
+    },
+    "8000": {
+      "bound_by": "node",
+      "host_published": true,
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "node-vllm"
+    },
+    "8001": {
+      "bound_by": "node",
+      "host_published": false,
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "node-vllm-embed"
+    },
+    "8002": {
+      "bound_by": "node",
+      "host_published": false,
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "node-vllm-rerank"
+    },
+    "8003": {
+      "bound_by": "node",
+      "host_published": false,
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "node-vllm-audio"
+    },
+    "8080": {
+      "bound_by": "node",
+      "host_published": true,
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "node-agent-gateway"
+    },
+    "8081": {
+      "bound_by": "node",
+      "host_published": true,
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "node-control-gateway"
+    },
+    "8222": {
+      "bound_by": "node",
+      "host_published": true,
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "node-nats-monitor"
+    },
+    "8899": {
+      "bound_by": "node",
+      "host_published": true,
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "node-control-admin"
+    },
+    "9090": {
+      "bound_by": "node",
+      "host_published": true,
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "node-compute"
+    },
+    "9100": {
+      "bound_by": "node",
+      "host_published": false,
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "node-kvrouter"
+    },
+    "9180": {
+      "bound_by": "node",
+      "host_published": false,
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "node-control-metrics"
+    }
+  },
+  "note": "Generated from contracts/*.json. Regenerate with `make render`.",
+  "ports": {
+    "11501": {
+      "bound_by": "peer",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "openshell-model-proxy"
+    },
+    "14201": {
+      "bound_by": "peer",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "openshell-forward"
+    },
+    "17670": {
+      "bound_by": "peer",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "openshell-gateway"
+    },
+    "4094": {
+      "bound_by": "both",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "memory-router"
+    },
+    "4096": {
+      "bound_by": "peer",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "dispatch-bridge"
+    },
+    "4097": {
+      "bound_by": "peer",
+      "implementation_state": "provisioned",
+      "runtime": "not-listening",
+      "service": "agent-engineering"
+    },
+    "4098": {
+      "bound_by": "peer",
+      "implementation_state": "provisioned",
+      "runtime": "not-listening",
+      "service": "agent-cyber"
+    },
+    "4100": {
+      "bound_by": "peer",
+      "implementation_state": "provisioned",
+      "runtime": "not-listening",
+      "service": "agent-vault-curator"
+    },
+    "4180": {
+      "bound_by": "both",
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "oauth2-proxy"
+    },
+    "4200": {
+      "bound_by": "peer",
+      "implementation_state": "spec-only",
+      "runtime": "not-listening",
+      "service": "opencode-serve"
+    },
+    "4201": {
+      "bound_by": "peer",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "share-intake"
+    },
+    "4202": {
+      "bound_by": "peer",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "session-transfer"
+    },
+    "4203": {
+      "bound_by": "master",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "share-ratification"
+    },
+    "4210": {
+      "bound_by": "both",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "cluster-election"
+    },
+    "4211": {
+      "bound_by": "peer",
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "liveness-probe"
+    },
+    "4220": {
+      "bound_by": "master",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "git-repo"
+    },
+    "4221": {
+      "bound_by": "master",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "file-share"
+    },
+    "4222": {
+      "bound_by": "master",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "nat-gateway"
+    },
+    "4223": {
+      "bound_by": "master",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "vector-embed"
+    },
+    "4224": {
+      "bound_by": "master",
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "reflex-broker"
+    },
+    "5000": {
+      "bound_by": "master",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "container-registry"
+    },
+    "51820": {
+      "bound_by": "both",
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "wireguard"
+    },
+    "8088": {
+      "bound_by": "master",
+      "implementation_state": "provisioned",
+      "runtime": "not-verifiable-here",
+      "service": "admin-surface"
+    },
+    "8089": {
+      "bound_by": "master",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "resource-directory"
+    },
+    "8090": {
+      "bound_by": "master",
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "master-peer-intake"
+    },
+    "8091": {
+      "bound_by": "master",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "uplift-intake"
+    },
+    "8092": {
+      "bound_by": "master",
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "master-admin-sso"
+    },
+    "8101": {
+      "bound_by": "both",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "model-router"
+    },
+    "8181": {
+      "bound_by": "both",
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "node-webui-ingress"
+    },
+    "8182": {
+      "bound_by": "both",
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "node-admin-gateway"
+    },
+    "9090": {
+      "bound_by": "peer",
+      "implementation_state": "implemented",
+      "runtime": "not-listening",
+      "service": "guard"
+    },
+    "9443": {
+      "bound_by": "master",
+      "implementation_state": "implemented",
+      "runtime": "not-verifiable-here",
+      "service": "identity-provider"
+    }
+  },
+  "schema_version": "1.0"
+}

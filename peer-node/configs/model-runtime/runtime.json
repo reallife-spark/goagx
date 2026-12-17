@@ -1,0 +1,46 @@
+{
+  "schema": "sparknet-model-runtime/1",
+  "role": "peer",
+  "node": "agx64",
+  "description": "The peer's on-demand teacher runtime. The 64 GB peer host holds the teacher; the 32 GB Master holds the student. A teacher is a warm lease, not a per-request cold start, and the peer does not use it to run the default user chat model.",
+  "defaults": {
+    "idle_stop_minutes": 45,
+    "min_free_gb": 20,
+    "health_timeout_seconds": 180,
+    "memory_safety_gb": 4
+  },
+  "profiles": {
+    "teacher": {
+      "model_id": "qwen3-30b-a3b-2507-q4-k-m",
+      "compose_file": "master-node/configs/model-runtime/docker-compose.teacher.yml",
+      "project": "sparknet-teacher",
+      "profile": "teacher",
+      "services": [
+        "teacher"
+      ],
+      "model_env": "TEACHER_MODEL_FILE",
+      "memory_gb": 35,
+      "health_url": "http://127.0.0.1:8100/health",
+      "idle_stop_minutes": 45,
+      "conflicts": [
+        "teacher-reference"
+      ]
+    },
+    "teacher-reference": {
+      "model_id": "qwen3.6-35b-a3b-q4-k-m",
+      "compose_file": "master-node/configs/model-runtime/docker-compose.teacher.yml",
+      "project": "sparknet-teacher",
+      "profile": "teacher",
+      "services": [
+        "teacher"
+      ],
+      "model_env": "TEACHER_MODEL_FILE",
+      "memory_gb": 23,
+      "health_url": "http://127.0.0.1:8100/health",
+      "idle_stop_minutes": 30,
+      "conflicts": [
+        "teacher"
+      ]
+    }
+  }
+}

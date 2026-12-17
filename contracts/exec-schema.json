@@ -1,0 +1,157 @@
+{
+  "contract": "exec-schema",
+  "schema_version": "1.0",
+  "description": "The signed JSON-RPC contract for the user-privileged execution daemon. A request is an argv vector, never a shell string. The daemon runs it under the attested operator's OS identity, inside the user's vault, with a bounded timeout and bounded output.",
+  "request": {
+    "schema": "sparknet-exec-request/1",
+    "fields": [
+      "schema_version",
+      "request_id",
+      "node_id",
+      "user_id",
+      "argv",
+      "cwd",
+      "env",
+      "timeout_seconds",
+      "operator_os",
+      "capabilities",
+      "nonce",
+      "issued_at",
+      "expires_at",
+      "signature_b64"
+    ],
+    "required": [
+      "schema_version",
+      "request_id",
+      "node_id",
+      "user_id",
+      "argv",
+      "cwd",
+      "timeout_seconds",
+      "operator_os",
+      "capabilities",
+      "nonce",
+      "issued_at",
+      "expires_at",
+      "signature_b64"
+    ],
+    "signed_fields": [
+      "schema_version",
+      "request_id",
+      "node_id",
+      "user_id",
+      "argv",
+      "cwd",
+      "env",
+      "timeout_seconds",
+      "operator_os",
+      "capabilities",
+      "nonce",
+      "issued_at",
+      "expires_at"
+    ],
+    "argv": "A non-empty list of strings. It is executed as a vector; no shell parses it.",
+    "cwd": "A relative POSIX path inside the user's vault; no absolute path and no parent escape.",
+    "env": "Only the declared allow-list keys; values are strings.",
+    "timeout_seconds": "1..300.",
+    "operator_os": "The attested OS identity: uid, euid, username, groups and is_root. It is accepted only from a verified grant; an absent attestation is refused and is never treated as root.",
+    "capabilities": "The capabilities the caller presents; the daemon still checks that the request does not need more."
+  },
+  "response": {
+    "schema": "sparknet-exec-response/1",
+    "fields": [
+      "schema_version",
+      "request_id",
+      "node_id",
+      "user_id",
+      "exit_code",
+      "stdout",
+      "stderr",
+      "started_at",
+      "completed_at",
+      "truncated",
+      "signature_b64"
+    ],
+    "required": [
+      "schema_version",
+      "request_id",
+      "node_id",
+      "user_id",
+      "exit_code",
+      "stdout",
+      "stderr",
+      "started_at",
+      "completed_at",
+      "truncated"
+    ]
+  },
+  "limits": {
+    "max_timeout_seconds": 300,
+    "max_request_ttl_seconds": 3600,
+    "clock_skew_seconds": 300,
+    "max_output_bytes": 1048576,
+    "env_allow_list": [
+      "HOME",
+      "LANG",
+      "LC_ALL",
+      "PATH",
+      "TERM",
+      "TMPDIR",
+      "USER",
+      "XDG_CACHE_HOME",
+      "XDG_CONFIG_HOME",
+      "XDG_DATA_HOME"
+    ]
+  },
+  "rules": [
+    "No shell, no string command and no implicit interpreter. The request is an argv vector.",
+    "The working directory is relative and inside the user's vault.",
+    "The environment is an allow-list; an unknown key is refused.",
+    "The attested operator OS identity caps the execution; an absent attestation runs nothing.",
+    "The output is bounded and marked truncated when it exceeds the limit.",
+    "A request is accepted only after its signature and its operator_os/capabilities grant are verified; the shape validator refuses an unverified request.",
+    "A signature proves provenance; it does not grant a capability.",
+    "An expired request is refused, never replayed; the lifetime is bounded and issued_at may not be far in the future."
+  ],
+  "refusal_codes": [
+    "approval-expired",
+    "approval-required",
+    "bad-argv",
+    "bad-capabilities",
+    "bad-cwd",
+    "bad-env",
+    "bad-exit-code",
+    "bad-nonce",
+    "bad-operator-os",
+    "bad-output",
+    "bad-timeout",
+    "expired-request",
+    "malformed-request",
+    "malformed-response",
+    "not-allowlisted",
+    "subject-unverified"
+  ],
+  "policy": {
+    "schema": "sparknet-exec-policy/1",
+    "fields": [
+      "allowed_argv",
+      "cwd_roots",
+      "env_allow",
+      "max_timeout_seconds",
+      "max_output_bytes",
+      "approval_ttl_seconds",
+      "audit_path"
+    ],
+    "allowed_argv": "An ordered list of {binary, args} entries. A request matches one entry exactly or by an explicit prefix; no glob, shell expansion or interpreter.",
+    "cwd_roots": "Relative vault paths an execution may use. Empty means no execution.",
+    "env_allow": "The subset of the env allow-list an operator may set; the daemon always supplies PATH.",
+    "approval_ttl_seconds": "1..3600; a mutating command needs a signed approval no older than this.",
+    "audit_path": "Node-state-relative append-only JSONL path; a request is audited before and after execution.",
+    "rules": [
+      "No allowlist, no execution. The daemon starts validate-only until an operator installs a policy.",
+      "The policy is data; it cannot grant a capability or reach the signer.",
+      "A request that does not match an allowlist entry is refused before any process is created.",
+      "The daemon never accepts a shell, interpreter or wildcard entry."
+    ]
+  }
+}

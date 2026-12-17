@@ -1,0 +1,13 @@
+# goSpark pin — the single source for which goSpark revision the goagx
+# distribution builds against (fabric PLAN Step 62).
+#
+# Consumed by:
+#   goagx/bootstrap-agx.sh          fetch + `make build build-gpu` on the device
+#   scripts/sparknet-goagx-publish.sh   VERSIONS.json in the published manifest
+#
+# A bump is a reviewed commit: change the SHA here, run
+# `make goagx-publish` and note the goSpark changelog in the release message.
+# Repo visibility is private; the device needs a fine-grained PAT or a
+# deploy key with read access to reallife-spark/gospark.
+GOSPARK_REPO=https://github.com/reallife-spark/gospark.git
+GOSPARK_SHA=85815b33dce947b7474d3b0cd8b20abda472e074

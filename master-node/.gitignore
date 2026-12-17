@@ -1,0 +1,12 @@
+
+__pycache__/
+*.pyc
+.env
+.state/
+.obsidian/
+
+_staging/
+.scratch/
+.ua/
+.understand-anything/
+evidence-repo/
